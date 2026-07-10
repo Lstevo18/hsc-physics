@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 6: Electromagnetism — Study Notes</title>
+<meta name="description" content="HSC Physics Module 6 Electromagnetism study notes: fields, the motor effect, electromagnetic induction and applications.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html"><span class="spark">Φ</span> HSC Physics · Revision Hub</a>
+    <button class="menu-btn" onclick="document.getElementById('nav').classList.toggle('show')">☰</button>
+    <nav class="links" id="nav">
+      <a href="index.html">Home</a>
+      <a href="modules.html" class="active">Modules 5–8</a>
+      <a href="planner.html">Planner</a>
+      <a href="flashcards.html">Flashcards</a>
+      <a href="reference.html">Reference</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Home</a> › <a href="modules.html">Modules</a> › Module 6</div>
+    <div class="eyebrow" style="color:var(--coral-soft)">Module 6 · Study notes</div>
+    <h1>Electromagnetism</h1>
+    <p>Charged particles in fields, the force on current-carrying conductors, electromagnetic induction, and the machines built on them.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="notes-layout">
+      <aside class="toc">
+        <h4>On this page</h4>
+        <a href="#iq1">IQ1 · Particles &amp; Fields</a>
+        <a href="#iq2">IQ2 · The Motor Effect</a>
+        <a href="#iq3">IQ3 · EM Induction</a>
+        <a href="#iq4">IQ4 · Applications</a>
+        <a href="#worked">Worked examples</a>
+        <a href="#exam">Exam focus</a>
+      </aside>
+
+      <main class="notes">
+
+        <div class="note-block" id="iq1">
+          <span class="iqlabel" style="background:var(--m6)">Inquiry Question 1</span>
+          <h3>Charged Particles, Conductors and Fields</h3>
+          <p class="lead-note">What happens to stationary and moving charged particles when they interact with an electric or magnetic field?</p>
+
+          <h4>Electric fields</h4>
+          <p>Between two parallel charged plates the field is <b>uniform</b>. A charge in this field feels a constant force and, if free to move, accelerates — following a parabolic path much like a projectile.</p>
+          <div class="callout eqn">
+            <span class="lab">Uniform field, force and work</span>
+            <div class="eqrow">E = V / d</div>
+            <div class="eqrow">F = qE = qV / d</div>
+            <div class="eqrow">W = qV = qEd</div>
+          </div>
+
+          <h4>Magnetic fields</h4>
+          <p>A charge moving through a magnetic field feels a force perpendicular to <b>both</b> its velocity and the field. Because the force is always perpendicular to motion, it changes direction but not speed, producing <b>circular</b> motion.</p>
+          <div class="callout eqn">
+            <span class="lab">Magnetic force on a moving charge</span>
+            <div class="eqrow">F = qvB sinθ</div>
+            <div class="eqrow">r = mv / qB &nbsp;(radius of the circular path)</div>
+          </div>
+
+          <div class="callout def">
+            <span class="lab">Velocity selector</span>
+            When electric and magnetic forces on a charge are balanced (<b>qE = qvB</b>), only particles with speed <b>v = E/B</b> pass straight through, regardless of charge or mass.
+          </div>
+          <div class="callout warn">
+            <span class="lab">Common mistake</span>
+            The magnetic force does no work (it's perpendicular to motion), so a magnetic field alone can change a charged particle's direction but never its speed or kinetic energy.
+          </div>
+        </div>
+
+        <div class="note-block" id="iq2">
+          <span class="iqlabel" style="background:var(--m6)">Inquiry Question 2</span>
+          <h3>The Motor Effect</h3>
+          <p class="lead-note">Under what circumstances is a force produced on a current-carrying conductor in a magnetic field?</p>
+
+          <p>A wire carrying a current is a stream of moving charges, so it too experiences a force in a magnetic field. This is the <b>motor effect</b>.</p>
+          <div class="callout eqn">
+            <span class="lab">Force on a conductor &amp; between conductors</span>
+            <div class="eqrow">F = BIl sinθ</div>
+            <div class="eqrow">F / l = μ₀ I₁ I₂ / 2πr</div>
+          </div>
+          <p>Force direction is found with the <b>right-hand rule</b> (or right-hand slap rule): fingers point along the field, thumb along the conventional current, palm pushes in the direction of the force.</p>
+
+          <div class="callout def">
+            <span class="lab">Parallel conductors</span>
+            Two parallel wires carrying current in the <b>same direction attract</b>; opposite directions <b>repel</b>. This mutual force historically defined the ampere.
+          </div>
+        </div>
+
+        <div class="note-block" id="iq3">
+          <span class="iqlabel" style="background:var(--m6)">Inquiry Question 3</span>
+          <h3>Electromagnetic Induction</h3>
+          <p class="lead-note">How are electric and magnetic fields related?</p>
+
+          <p>A <b>changing</b> magnetic flux through a circuit induces an EMF (voltage). Flux is the amount of field passing through an area:</p>
+          <div class="callout eqn">
+            <span class="lab">Flux, Faraday's Law &amp; transformers</span>
+            <div class="eqrow">Φ = BA cosθ</div>
+            <div class="eqrow">ε = −N ΔΦ / Δt</div>
+            <div class="eqrow">Vₚ / Vₛ = Nₚ / Nₛ &nbsp;;&nbsp; Vₚ Iₚ = Vₛ Iₛ</div>
+          </div>
+
+          <p><b>Faraday's Law</b> says the induced EMF is proportional to the rate of change of flux linkage. <b>Lenz's Law</b> (the minus sign) says the induced current opposes the change that produced it — a direct consequence of the <b>conservation of energy</b>. You have to do work against the induced effect to generate electrical energy.</p>
+
+          <h4>Transformers</h4>
+          <p>A transformer uses a changing flux in a shared iron core to step voltage up or down according to the turns ratio. In an ideal transformer, power in equals power out, so stepping voltage <b>up</b> steps current <b>down</b>. This is why power is transmitted at high voltage — to reduce <span class="eq">I²R</span> heating losses in the lines.</p>
+
+          <div class="callout tip">
+            <span class="lab">Band 6 tip</span>
+            When asked to explain a direction of induced current, always tie your reasoning explicitly to Lenz's Law and conservation of energy — that link is what distinguishes a top-band response.
+          </div>
+        </div>
+
+        <div class="note-block" id="iq4">
+          <span class="iqlabel" style="background:var(--m6)">Inquiry Question 4</span>
+          <h3>Applications of the Motor Effect</h3>
+          <p class="lead-note">How has knowledge about the motor effect been applied to technological advances?</p>
+
+          <h4>The DC motor</h4>
+          <p>A current-carrying coil in a magnetic field experiences a torque that makes it rotate. The <b>split-ring commutator</b> reverses the current in the coil every half-turn, so the torque always drives rotation in the same direction. Brushes maintain electrical contact with the spinning commutator.</p>
+
+          <h4>Back EMF</h4>
+          <p>As a motor's coil spins it also acts as a generator, inducing an EMF that <b>opposes</b> the supply voltage (Lenz's Law again). This <b>back EMF</b> grows with rotational speed and limits the current the motor draws. At start-up the back EMF is zero, which is why motors draw a large starting current.</p>
+
+          <h4>AC induction motors &amp; generators</h4>
+          <p>An AC induction motor uses a rotating magnetic field in the stator to induce eddy currents in the rotor; by Lenz's Law the resulting forces drag the rotor around. A generator is the reverse energy conversion — mechanical rotation induces an EMF via Faraday's Law.</p>
+
+          <div class="callout def">
+            <span class="lab">Same physics, opposite conversions</span>
+            A <b>motor</b> converts electrical energy to mechanical; a <b>generator</b> converts mechanical to electrical. Both rely on the interaction of magnetic fields with currents.
+          </div>
+        </div>
+
+        <div class="note-block" id="worked">
+          <span class="iqlabel" style="background:var(--coral)">Worked examples</span>
+          <h3>Worked examples — Module 6</h3>
+          <p class="lead-note">Each one shows the full method: formula → substitution → answer with units. Cover the working and try it before you read on.</p>
+
+          <h4>Example 1 · Force on a current-carrying conductor</h4>
+          <p><b>Q.</b> A straight conductor of length 0.25 m carries a current of 4.0 A perpendicular to a uniform magnetic field of 0.60 T. Find the force on the conductor.</p>
+          <div class="callout eqn">
+            <span class="lab">Working</span>
+            <div class="eqrow">F = BIl sinθ, with θ = 90° so sinθ = 1</div>
+            <div class="eqrow">F = 0.60 × 4.0 × 0.25 = 0.60 N</div>
+          </div>
+          <p><b>A.</b> The force on the conductor is 0.60 N.</p>
+
+          <h4>Example 2 · Induced EMF (Faraday's Law)</h4>
+          <p><b>Q.</b> The magnetic flux through a 150-turn coil changes from 0.040 Wb to 0.010 Wb in 0.20 s. Find the magnitude of the average induced EMF.</p>
+          <div class="callout eqn">
+            <span class="lab">Working</span>
+            <div class="eqrow">ε = −N ΔΦ/Δt</div>
+            <div class="eqrow">|ε| = 150 × (0.040 − 0.010) / 0.20</div>
+            <div class="eqrow">|ε| = 150 × 0.030 / 0.20 = 22.5 V</div>
+          </div>
+          <p><b>A.</b> The average induced EMF has magnitude 22.5 V. (Its direction opposes the decrease in flux, by Lenz's Law.)</p>
+
+          <h4>Example 3 · Ideal transformer</h4>
+          <p><b>Q.</b> A transformer steps 240 V down to 12 V. The primary coil has 1000 turns and draws a current of 0.50 A. Assuming it is ideal, find the number of secondary turns and the secondary current.</p>
+          <div class="callout eqn">
+            <span class="lab">Working</span>
+            <div class="eqrow">Nₛ = Nₚ × Vₛ/Vₚ = 1000 × 12/240 = 50 turns</div>
+            <div class="eqrow">Power conserved: Vₚ Iₚ = Vₛ Iₛ</div>
+            <div class="eqrow">Iₛ = Vₚ Iₚ / Vₛ = 240 × 0.50 / 12 = 10 A</div>
+          </div>
+          <p><b>A.</b> The secondary has 50 turns and carries a current of 10 A. (Voltage steps down, current steps up.)</p>
+        </div>
+
+        <div class="note-block" id="exam">
+          <span class="iqlabel" style="background:var(--navy)">Exam focus</span>
+          <h3>What examiners reward in Module 6</h3>
+          <ul>
+            <li>Correct, explicit use of the right-hand rule to justify force and current directions.</li>
+            <li>Connecting Lenz's Law to conservation of energy every time induction direction is discussed.</li>
+            <li>Explaining transformer/transmission logic quantitatively (voltage up → current down → lower <span class="eq">I²R</span> loss).</li>
+            <li>Describing the commutator's precise role and the origin and effect of back EMF.</li>
+          </ul>
+        </div>
+
+        <div class="mod-pager">
+          <a href="module-5.html"><small>Previous module</small><b>← 5 · Advanced Mechanics</b></a>
+          <a class="nxt" href="module-7.html"><small>Next module</small><b>7 · The Nature of Light →</b></a>
+        </div>
+
+      </main>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>HSC Physics Revision Hub</b> — Module 6: Electromagnetism.</p>
+    <p><a href="modules.html">All modules</a> · <a href="flashcards.html">Flashcards</a> · <a href="planner.html">Planner</a> · <a href="reference.html">Reference</a></p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formula & Data Sheet — HSC Physics Revision Hub</title>
+<meta name="description" content="The NESA HSC Physics data sheet constants and formula sheet, organised by topic with a note on what to use each formula for.">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .const-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+  .const{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow-sm)}
+  .const .sym{font-family:var(--mathf);color:var(--petrol-deep);font-size:1.05rem}
+  .const .nm{display:block;font-size:.78rem;color:var(--ink-soft);margin-bottom:4px}
+  .const .val{font-family:var(--mathf);color:var(--navy);font-weight:700}
+  .fgroup{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-sm);margin-bottom:18px;overflow:hidden}
+  .fgroup .gh{display:flex;align-items:center;gap:12px;padding:14px 20px;color:#fff}
+  .fgroup .gh b{font-family:var(--serif);font-size:1.1rem}
+  .fgroup .gh .mtag{margin-left:auto;font-size:.72rem;font-weight:700;letter-spacing:.06em;background:rgba(255,255,255,.2);padding:3px 10px;border-radius:20px}
+  .frow{display:grid;grid-template-columns:minmax(160px,1fr) 1.4fr;gap:16px;padding:13px 20px;border-top:1px solid var(--line);align-items:baseline}
+  .frow .f{font-family:var(--mathf);font-size:1.05rem;color:var(--navy);font-weight:700}
+  .frow .u{font-size:.9rem;color:var(--ink-soft)}
+  @media(max-width:640px){.frow{grid-template-columns:1fr;gap:4px}}
+  .fsearch{margin-bottom:22px}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html"><span class="spark">Φ</span> HSC Physics · Revision Hub</a>
+    <button class="menu-btn" onclick="document.getElementById('nav').classList.toggle('show')">☰</button>
+    <nav class="links" id="nav">
+      <a href="index.html">Home</a>
+      <a href="modules.html">Modules 5–8</a>
+      <a href="planner.html">Planner</a>
+      <a href="flashcards.html">Flashcards</a>
+      <a href="reference.html" class="active">Reference</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Home</a> › Reference</div>
+    <div class="eyebrow" style="color:var(--coral-soft)">Formula &amp; data sheet</div>
+    <h1>The reference sheet, decoded</h1>
+    <p>The constants and formulas NESA provides in every HSC Physics exam, grouped by topic with a plain note on what each is for. Learn where things live so you're not hunting under exam pressure.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Page 1 · Data sheet</span>
+      <h2>Physical constants</h2>
+      <p>These values are given — you don't memorise them, but you should recognise which one a question needs.</p>
+    </div>
+    <div class="const-grid">
+      <div class="const"><span class="nm">Speed of light in vacuum</span><span class="sym">c</span> = <span class="val">3.00 × 10⁸ m s⁻¹</span></div>
+      <div class="const"><span class="nm">Charge on the electron</span><span class="sym">e</span> = <span class="val">1.602 × 10⁻¹⁹ C</span></div>
+      <div class="const"><span class="nm">Mass of the electron</span><span class="sym">mₑ</span> = <span class="val">9.109 × 10⁻³¹ kg</span></div>
+      <div class="const"><span class="nm">Mass of the proton</span><span class="sym">mₚ</span> = <span class="val">1.673 × 10⁻²⁷ kg</span></div>
+      <div class="const"><span class="nm">Mass of the neutron</span><span class="sym">mₙ</span> = <span class="val">1.675 × 10⁻²⁷ kg</span></div>
+      <div class="const"><span class="nm">Planck constant</span><span class="sym">h</span> = <span class="val">6.626 × 10⁻³⁴ J s</span></div>
+      <div class="const"><span class="nm">Universal gravitational constant</span><span class="sym">G</span> = <span class="val">6.67 × 10⁻¹¹ N m² kg⁻²</span></div>
+      <div class="const"><span class="nm">Gravity at Earth's surface</span><span class="sym">g</span> = <span class="val">9.8 m s⁻²</span></div>
+      <div class="const"><span class="nm">Permeability of free space</span><span class="sym">μ₀</span> = <span class="val">4π × 10⁻⁷ N A⁻²</span></div>
+      <div class="const"><span class="nm">Permittivity of free space</span><span class="sym">ε₀</span> = <span class="val">8.854 × 10⁻¹² F m⁻¹</span></div>
+      <div class="const"><span class="nm">Mass of Earth</span><span class="sym">M_E</span> = <span class="val">6.0 × 10²⁴ kg</span></div>
+      <div class="const"><span class="nm">Radius of Earth</span><span class="sym">R_E</span> = <span class="val">6.371 × 10⁶ m</span></div>
+      <div class="const"><span class="nm">Speed of sound in air</span><span class="sym">v</span> = <span class="val">340 m s⁻¹</span></div>
+      <div class="const"><span class="nm">Wien's displacement constant</span><span class="sym">b</span> = <span class="val">2.898 × 10⁻³ m K</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Pages 2–3 · Formula sheet</span>
+      <h2>Formulas by topic</h2>
+      <p>Search to jump to a formula, or browse the groups below. The right-hand note tells you when to reach for each one.</p>
+    </div>
+    <div class="term-tools fsearch">
+      <div class="search"><span>🔍</span><input id="fSearch" type="text" placeholder="Search a formula or keyword (e.g. flux, orbital, photon)…" oninput="filterFormulas()"></div>
+    </div>
+    <div id="formulaGroups"></div>
+    <p class="no-hits" id="fNoHits" style="display:none">No formula matches that search.</p>
+
+    <div class="callout warn" style="max-width:none;margin-top:24px">
+      <span class="lab">Not on the sheet — memorise these</span>
+      A few relationships you're expected to know are <b>not</b> printed on the NESA sheet, including <span class="eq">a꜀ = v²/r</span> in its derived forms for specific setups, <b>escape velocity</b> <span class="eq">v = √(2GM/r)</span>, <b>torque</b> <span class="eq">τ = rF sinθ</span>, the <b>total orbital energy</b> <span class="eq">E = −GMm/2r</span>, and <b>Malus's Law</b> <span class="eq">I = I₀cos²θ</span> and <b>Young's double slit</b> <span class="eq">d sinθ = mλ</span> in some years. Always check the current sheet for your exam year.
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>HSC Physics Revision Hub</b> — formula &amp; data sheet reference.</p>
+    <p>Values are the NESA HSC Physics data and formula sheet. Confirm against the official current sheet at <a href="https://www.nsw.gov.au/education-and-training/nesa/curriculum/hsc-exam-papers/physics-hsc-data-sheet">nsw.gov.au (NESA)</a>.</p>
+  </div>
+</footer>
+
+<script>
+const GROUPS=[
+  {t:"Motion & forces",tag:"Mod 5",colour:"#0f6b6f",f:[
+    ["v = u + at","Final velocity with no displacement term · m s⁻¹"],
+    ["s = ut + ½at²","Displacement when final velocity is unknown · m"],
+    ["v² = u² + 2as","Links velocity and displacement (no time) · m s⁻¹"],
+    ["s = ½(u + v)t","Displacement from average velocity · m"],
+    ["ΣF = ma","Newton's second law — always the net force · N"],
+    ["p = mv","Linear momentum for collisions/explosions · kg m s⁻¹"],
+    ["Impulse = FΔt = Δp","Force acting over a short time · N s"],
+    ["W = Fs cosθ","Work by a constant force at angle θ · J"],
+    ["P = W/t = Fv","Power — energy rate, or force × speed · W"],
+    ["K = ½mv²","Kinetic energy of a moving object · J"],
+    ["ΔU = mgΔh","Change in PE near Earth's surface · J"]]},
+  {t:"Circular & projectile motion",tag:"Mod 5",colour:"#0f6b6f",f:[
+    ["a꜀ = v²/r = 4π²r/T²","Centripetal acceleration toward the centre · m s⁻²"],
+    ["F꜀ = mv²/r = 4π²mr/T²","Net inward force for circular motion · N"],
+    ["x = uₓt = u cosθ · t","Horizontal projectile motion (constant v) · m"],
+    ["y = u sinθ · t − ½gt²","Vertical projectile motion (accelerates at g) · m"]]},
+  {t:"Gravitation & orbits",tag:"Mod 5",colour:"#0f6b6f",f:[
+    ["F = GMm/r²","Newton's law of universal gravitation · N"],
+    ["U = −GMm/r","Gravitational PE (far from surface, negative) · J"],
+    ["v = √(GM/r)","Orbital velocity for a circular orbit · m s⁻¹"],
+    ["r³/T² = GM/4π²","Kepler's third law (period–radius) · m³ s⁻²"]]},
+  {t:"Waves & sound",tag:"Mod 5/7",colour:"#1b6a8a",f:[
+    ["v = fλ","Wave speed from frequency and wavelength · m s⁻¹"],
+    ["f′ = f (vw+vo)/(vw−vs)","Doppler effect — moving source/observer · Hz"],
+    ["T = 1/f","Period from frequency · s"]]},
+  {t:"Electricity & magnetism",tag:"Mod 6",colour:"#2f7d9e",f:[
+    ["q = It","Charge from a steady current · C"],
+    ["W = qV","Work on a charge through a potential difference · J"],
+    ["F = kq₁q₂/r² = q₁q₂/4πε₀r²","Coulomb's law between point charges · N"],
+    ["E = F/q = kQ/r²","Electric field strength · N C⁻¹ (V m⁻¹)"],
+    ["V = IR","Ohm's law for ohmic conductors · V"],
+    ["P = VI = I²R = V²/R","Electrical power / dissipation · W"],
+    ["F = BIl sinθ","Force on a current-carrying conductor · N"],
+    ["F = qvB sinθ","Force on a moving charge in a field · N"]]},
+  {t:"Electromagnetic induction",tag:"Mod 6",colour:"#2f7d9e",f:[
+    ["Φ = BA cosθ","Magnetic flux (θ from the normal) · Wb"],
+    ["ε = −N ΔΦ/Δt","Faraday's law — induced EMF · V"],
+    ["Vₚ/Vₛ = Nₚ/Nₛ","Ideal transformer turns ratio · —"]]},
+  {t:"Light & quantum physics",tag:"Mod 7",colour:"#ef6a4d",f:[
+    ["λ_max = b/T","Wien's law — peak wavelength vs temperature · m"],
+    ["E = hf = hc/λ","Energy of a single photon · J"],
+    ["K_max = hf − φ","Photoelectric effect (φ = work function) · J"],
+    ["t = t₀/√(1−v²/c²)","Time dilation (t₀ = proper time) · s"],
+    ["L = L₀√(1−v²/c²)","Length contraction (L₀ = proper length) · m"],
+    ["pᵥ = m₀v/√(1−v²/c²)","Relativistic momentum · kg m s⁻¹"]]},
+  {t:"Nuclear & the Standard Model",tag:"Mod 8",colour:"#8a63c9",f:[
+    ["E = mc²","Mass–energy equivalence (ΔE = Δmc²) · J"],
+    ["λ = h/mv","de Broglie matter wavelength · m"],
+    ["1/λ = R(1/n_f² − 1/n_i²)","Hydrogen spectral series (Rydberg) · m⁻¹"],
+    ["N = N₀e^(−λt)","Radioactive decay of a sample · —"],
+    ["t½ = ln2 / λ","Half-life from the decay constant · s"]]}
+];
+function renderGroups(groups){
+  document.getElementById('formulaGroups').innerHTML=groups.map(gp=>`
+    <div class="fgroup">
+      <div class="gh" style="background:${gp.colour}"><b>${gp.t}</b><span class="mtag">${gp.tag}</span></div>
+      ${gp.f.map(([f,u])=>`<div class="frow"><span class="f">${f}</span><span class="u">${u}</span></div>`).join('')}
+    </div>`).join('');
+}
+function filterFormulas(){
+  const q=document.getElementById('fSearch').value.toLowerCase().trim();
+  if(!q){renderGroups(GROUPS);document.getElementById('fNoHits').style.display='none';return;}
+  const filtered=GROUPS.map(gp=>({...gp,f:gp.f.filter(([f,u])=>(f+" "+u).toLowerCase().includes(q))})).filter(gp=>gp.f.length);
+  renderGroups(filtered);
+  document.getElementById('fNoHits').style.display=filtered.length?'none':'block';
+}
+renderGroups(GROUPS);
+</script>
+</body>
+</html>

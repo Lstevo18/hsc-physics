@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 7: The Nature of Light — Study Notes</title>
+<meta name="description" content="HSC Physics Module 7 The Nature of Light study notes: EM spectrum, wave and quantum models, photoelectric effect and special relativity.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html"><span class="spark">Φ</span> HSC Physics · Revision Hub</a>
+    <button class="menu-btn" onclick="document.getElementById('nav').classList.toggle('show')">☰</button>
+    <nav class="links" id="nav">
+      <a href="index.html">Home</a>
+      <a href="modules.html" class="active">Modules 5–8</a>
+      <a href="planner.html">Planner</a>
+      <a href="flashcards.html">Flashcards</a>
+      <a href="reference.html">Reference</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Home</a> › <a href="modules.html">Modules</a> › Module 7</div>
+    <div class="eyebrow" style="color:var(--coral-soft)">Module 7 · Study notes</div>
+    <h1>The Nature of Light</h1>
+    <p>How the wave and quantum models of light developed — from Maxwell's electromagnetic waves and spectroscopy to the photon and Einstein's special relativity.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="notes-layout">
+      <aside class="toc">
+        <h4>On this page</h4>
+        <a href="#iq1">IQ1 · EM Spectrum</a>
+        <a href="#iq2">IQ2 · Wave Model</a>
+        <a href="#iq3">IQ3 · Quantum Model</a>
+        <a href="#iq4">IQ4 · Special Relativity</a>
+        <a href="#worked">Worked examples</a>
+        <a href="#exam">Exam focus</a>
+      </aside>
+
+      <main class="notes">
+
+        <div class="note-block" id="iq1">
+          <span class="iqlabel" style="background:var(--m7)">Inquiry Question 1</span>
+          <h3>Electromagnetic Spectrum</h3>
+          <p class="lead-note">What is light?</p>
+
+          <p><b>Maxwell</b> unified electricity and magnetism and predicted self-propagating <b>electromagnetic waves</b> — oscillating electric and magnetic fields at right angles, travelling at the speed of light. This established light as one small band of a much wider spectrum: radio, microwave, infrared, visible, ultraviolet, X-ray and gamma.</p>
+
+          <h4>Spectroscopy</h4>
+          <p>The light from stars carries information. Analysing stellar spectra reveals a star's <b>composition</b> (from characteristic absorption/emission lines), <b>surface temperature</b>, <b>density</b>, <b>rotational velocity</b> (line broadening) and <b>translational velocity</b> (Doppler shift of lines).</p>
+
+          <h4>Black-body radiation</h4>
+          <p>A hot object emits a continuous spectrum whose peak wavelength depends only on its temperature.</p>
+          <div class="callout eqn">
+            <span class="lab">Wien's displacement law</span>
+            <div class="eqrow">λ_max = b / T</div>
+          </div>
+          <p>Hotter bodies peak at shorter (bluer) wavelengths — which is how the colour of a star gives away its temperature.</p>
+        </div>
+
+        <div class="note-block" id="iq2">
+          <span class="iqlabel" style="background:var(--m7)">Inquiry Question 2</span>
+          <h3>Light: The Wave Model</h3>
+          <p class="lead-note">Is light a particle or a wave?</p>
+
+          <p>Historically <b>Newton</b> favoured a particle (corpuscular) model while <b>Huygens</b> argued light was a wave. The wave model gained decisive support from phenomena that particles cannot explain: <b>diffraction</b> (bending around obstacles) and <b>interference</b>.</p>
+
+          <div class="callout eqn">
+            <span class="lab">Young's double slit</span>
+            <div class="eqrow">d sinθ = mλ &nbsp;(bright fringes, m = 0, 1, 2 …)</div>
+          </div>
+          <p>Young's experiment produced an interference pattern of bright and dark fringes — powerful evidence for the wave nature of light, and a way to measure its wavelength.</p>
+
+          <h4>Polarisation</h4>
+          <div class="callout eqn">
+            <span class="lab">Malus's law</span>
+            <div class="eqrow">I = I₀ cos²θ</div>
+          </div>
+          <p>Light can be <b>polarised</b>, meaning its oscillations can be restricted to one plane. Only a <b>transverse</b> wave can be polarised, so polarisation is direct evidence that light is a transverse wave. Malus's law gives the transmitted intensity through a polariser at angle θ.</p>
+        </div>
+
+        <div class="note-block" id="iq3">
+          <span class="iqlabel" style="background:var(--m7)">Inquiry Question 3</span>
+          <h3>Light: The Quantum Model</h3>
+          <p class="lead-note">How does the quantum model of light explain the phenomena that the wave model cannot?</p>
+
+          <p>Classical physics could not explain the black-body spectrum (the "ultraviolet catastrophe"). <b>Planck</b> resolved it by proposing energy is <b>quantised</b> — emitted in discrete packets:</p>
+          <div class="callout eqn">
+            <span class="lab">Quantum of energy</span>
+            <div class="eqrow">E = hf</div>
+          </div>
+
+          <h4>The photoelectric effect</h4>
+          <p>When light strikes a metal, electrons may be ejected — but only above a <b>threshold frequency</b>, instantaneously, and with an energy that depends on frequency, not intensity. The wave model cannot explain this. <b>Einstein</b> did, by treating light as <b>photons</b>, each delivering energy hf to a single electron:</p>
+          <div class="callout eqn">
+            <span class="lab">Einstein's photoelectric equation</span>
+            <div class="eqrow">K_max = hf − φ</div>
+          </div>
+          <ul>
+            <li><b>φ (work function)</b> — the minimum energy to free an electron from the metal.</li>
+            <li>Below the threshold frequency <span class="eq">f₀ = φ/h</span>, no electrons are emitted no matter how intense the light.</li>
+            <li>Increasing <b>intensity</b> increases the <b>number</b> of electrons, not their maximum energy.</li>
+            <li>A graph of <span class="eq">K_max</span> vs frequency is a straight line: gradient = <b>h</b>, x-intercept = threshold frequency.</li>
+          </ul>
+
+          <div class="callout tip">
+            <span class="lab">Band 6 tip</span>
+            When explaining why the photoelectric effect requires a particle model, name the specific features the wave model fails on — threshold frequency, instantaneous emission, and frequency (not intensity) controlling electron energy.
+          </div>
+        </div>
+
+        <div class="note-block" id="iq4">
+          <span class="iqlabel" style="background:var(--m7)">Inquiry Question 4</span>
+          <h3>Light and Special Relativity</h3>
+          <p class="lead-note">How does the behaviour of light affect concepts of time, space and matter?</p>
+
+          <p>The Michelson–Morley experiment found no evidence for an "aether", and the speed of light appeared constant regardless of motion. Einstein built <b>special relativity</b> on two postulates:</p>
+          <div class="callout def">
+            <span class="lab">Einstein's postulates</span>
+            <b>1.</b> The laws of physics are the same in all inertial (non-accelerating) frames.<br>
+            <b>2.</b> The speed of light in a vacuum is constant for all observers, regardless of the motion of source or observer.
+          </div>
+
+          <p>These lead to counter-intuitive but experimentally confirmed consequences:</p>
+          <div class="callout eqn">
+            <span class="lab">Relativistic effects</span>
+            <div class="eqrow">t = t₀ / √(1 − v²/c²) &nbsp;(time dilation)</div>
+            <div class="eqrow">l = l₀ √(1 − v²/c²) &nbsp;(length contraction)</div>
+            <div class="eqrow">p = mv / √(1 − v²/c²) &nbsp;(relativistic momentum)</div>
+            <div class="eqrow">E = mc² &nbsp;(mass–energy equivalence)</div>
+          </div>
+          <ul>
+            <li><b>Time dilation</b> — a moving clock runs slow relative to a stationary observer. <span class="eq">t₀</span> is the proper time measured in the clock's own frame.</li>
+            <li><b>Length contraction</b> — a moving object is measured as shorter along its direction of motion. <span class="eq">l₀</span> is the proper length.</li>
+            <li><b>Evidence:</b> muons created high in the atmosphere reach the ground in far greater numbers than classical decay predicts — explained by time dilation (our frame) or length contraction (the muon's frame).</li>
+            <li><b>E = mc²</b> shows mass is a form of energy; a tiny mass corresponds to a huge energy, underpinning nuclear binding energy in Module 8.</li>
+          </ul>
+        </div>
+
+        <div class="note-block" id="worked">
+          <span class="iqlabel" style="background:var(--coral)">Worked examples</span>
+          <h3>Worked examples — Module 7</h3>
+          <p class="lead-note">Each one shows the full method: formula → substitution → answer with units. Cover the working and try it before you read on.</p>
+
+          <h4>Example 1 · Photoelectric effect</h4>
+          <p><b>Q.</b> Light of wavelength 400 nm strikes a metal surface with work function 2.0 eV. Find the maximum kinetic energy of the ejected photoelectrons, in eV and in joules. (h = 6.626 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, 1 eV = 1.602 × 10⁻¹⁹ J)</p>
+          <div class="callout eqn">
+            <span class="lab">Working</span>
+            <div class="eqrow">E_photon = hc/λ = (6.626×10⁻³⁴ × 3.00×10⁸) / 400×10⁻⁹</div>
+            <div class="eqrow">E_photon = 4.97 × 10⁻¹⁹ J = 3.10 eV</div>
+            <div class="eqrow">K_max = hf − φ = 3.10 − 2.0 = 1.10 eV</div>
+            <div class="eqrow">K_max = 1.10 × 1.602×10⁻¹⁹ = 1.77 × 10⁻¹⁹ J</div>
+          </div>
+          <p><b>A.</b> K_max ≈ 1.10 eV ≈ 1.77 × 10⁻¹⁹ J.</p>
+
+          <h4>Example 2 · Wien's Law (star temperature)</h4>
+          <p><b>Q.</b> The spectrum of a star peaks at a wavelength of 480 nm. Estimate its surface temperature. (b = 2.898 × 10⁻³ m K)</p>
+          <div class="callout eqn">
+            <span class="lab">Working</span>
+            <div class="eqrow">λ_max = b/T &nbsp;⟹&nbsp; T = b/λ_max</div>
+            <div class="eqrow">T = 2.898×10⁻³ / 480×10⁻⁹ = 6.04 × 10³ K</div>
+          </div>
+          <p><b>A.</b> The surface temperature is about 6.0 × 10³ K.</p>
+
+          <h4>Example 3 · Time dilation</h4>
+          <p><b>Q.</b> A spacecraft travels past Earth at 0.80c. A process on board takes 6.0 years as measured by the crew (the proper time). How long does the process take as measured from Earth?</p>
+          <div class="callout eqn">
+            <span class="lab">Working</span>
+            <div class="eqrow">γ = 1 / √(1 − v²/c²) = 1 / √(1 − 0.80²)</div>
+            <div class="eqrow">γ = 1 / √0.36 = 1.67</div>
+            <div class="eqrow">t = γ t₀ = 1.67 × 6.0 = 10 years</div>
+          </div>
+          <p><b>A.</b> From Earth the process takes 10 years — longer than the 6.0 years measured on board, because the moving clock runs slow.</p>
+        </div>
+
+        <div class="note-block" id="exam">
+          <span class="iqlabel" style="background:var(--navy)">Exam focus</span>
+          <h3>What examiners reward in Module 7</h3>
+          <ul>
+            <li>Pinning specific evidence to specific models (interference/polarisation → wave; photoelectric effect → particle).</li>
+            <li>Interpreting photoelectric graphs correctly (gradient = h, intercepts = φ and f₀).</li>
+            <li>Distinguishing proper time / proper length and choosing the right frame in relativity problems.</li>
+            <li>Using experimental evidence (muons, Michelson–Morley) to justify relativistic claims.</li>
+          </ul>
+        </div>
+
+        <div class="mod-pager">
+          <a href="module-6.html"><small>Previous module</small><b>← 6 · Electromagnetism</b></a>
+          <a class="nxt" href="module-8.html"><small>Next module</small><b>8 · Universe to the Atom →</b></a>
+        </div>
+
+      </main>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>HSC Physics Revision Hub</b> — Module 7: The Nature of Light.</p>
+    <p><a href="modules.html">All modules</a> · <a href="flashcards.html">Flashcards</a> · <a href="planner.html">Planner</a> · <a href="reference.html">Reference</a></p>
+  </div>
+</footer>
+</body>
+</html>
